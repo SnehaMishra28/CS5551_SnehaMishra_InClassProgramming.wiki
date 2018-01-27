@@ -1,5 +1,22 @@
-Welcome to the CS5551_SnehaMishra_InClassProgramming wiki!
 For ICP 2: 
 Creating a single page application using bootstrap framework
 1. This page has two text fields that takes state code for example: MO and city name: Kansas City 
 2. It passes these values and display weather details of the city like temperature, wind, pressure, humidity etc.
+
+# In this exercise we access data (from a third party site - Weather Underground) and render views from an APIs.
+Below are the steps performed for the exercise.
+
+Step 1: In order to use the Wunderground API, you first need your own an API key. Getting an API key is easy and free.
+      a) Go to http://www.wunderground.com/weather/api/?MR=1.
+      b) Click “Sign Up for FREE!”.
+      c) Select the free Stratus Plan and you get 500 API calls per day for zero dollar.
+      d) Your key will look something like: fc-----------31d.
+Use the above key to make an API to Wunderground in the following format:
+
+
+The API returns JSON in the form : 
+
+
+
+
+
