@@ -7,15 +7,16 @@ Creating a single page application using bootstrap framework
 Below are the steps performed for the exercise.
 
 Step 1: In order to use the Wunderground API, you first need your own an API key. Getting an API key is easy and free.
-      a) Go to http://www.wunderground.com/weather/api/?MR=1.
+      a) Go to wunderground.com/weather/api/?MR=1 link.
       b) Click “Sign Up for FREE!”.
       c) Select the free Stratus Plan and you get 500 API calls per day for zero dollar.
       d) Your key will look something like: fc-----------31d.
-Use the above key to make an API to Wunderground in the following format:
+Use this key to make an API to Wunderground in the following format:
 
 
 The API returns JSON in the form : 
 
+![](https://github.com/SnehaMishra28/CS5551_SnehaMishra_InClassProgramming/blob/master/ICP2/Screen%20Shot%202018-01-27%20at%207.17.30%20AM.png)
 
 
 
