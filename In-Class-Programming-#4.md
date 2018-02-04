@@ -13,9 +13,9 @@ Professor: YugYung Lee
 # Objective
 
 # Features
-1. * 
-1. * 
-1. * 
+1.   
+1.   
+1.   
 
 # Steps
 ## Step 1
