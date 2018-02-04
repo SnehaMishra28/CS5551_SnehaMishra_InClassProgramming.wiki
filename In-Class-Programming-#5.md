@@ -2,7 +2,7 @@ Name: Sneha Mishra
 Class ID: 21  
 Email: smccr@mail.umkc.edu  
 Professor: YugYung Lee  
-[MyGitHub](https://github.com/SnehaMishra28/CS5551_SnehaMishra_InClassProgramming/wiki/In-Class-Programming-%234) 
+[MyGitHub](https://github.com/SnehaMishra28/CS5551_SnehaMishra_InClassProgramming/wiki/In-Class-Programming-%235) 
 
 Technical Partner: Cameron L'Ecuyer  
 Class ID: 17  
