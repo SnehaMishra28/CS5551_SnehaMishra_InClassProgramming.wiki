@@ -8,7 +8,7 @@ Technical Partner: Cameron L'Ecuyer
 Class ID: 17  
 Email: cjlth5@mail.umkc.edu  
 Professor: YugYung Lee  
-[GitHub](https://github.com/camlecuyer/CS5551_ICP_LEcuyer/wiki/ICP_Tutorial_3) 
+[GitHub](https://github.com/camlecuyer/CS5551_ICP_LEcuyer/wiki/ICP_Tutorial_4) 
 
 # Objective  
 * Creating Android  Device Emulator
