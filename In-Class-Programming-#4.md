@@ -56,3 +56,4 @@ Translation of English text
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/output2.png) 
 
 # References 
+1. https://stackoverflow.com/questions/46988102/errorcom-android-tools-aapt2-aapt2exception-aapt2-error-check-logs-for-detail
