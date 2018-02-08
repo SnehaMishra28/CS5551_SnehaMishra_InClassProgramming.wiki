@@ -10,25 +10,49 @@ Email: cjlth5@mail.umkc.edu
 Professor: YugYung Lee  
 [GitHub](https://github.com/camlecuyer/CS5551_ICP_LEcuyer/wiki/ICP_Tutorial_3) 
 
-# Objective
+# Objective  
+* Creating Android  Device Emulator
+* Request/Response  handling  in Android  App
+* Run Android  App in emulator/device
 
 # Features
-1.   
-1.   
-1.   
+1. Validate userName and password. 
+1. Create Translate activity app.
+1. Enable user to enter source and target language for translation.
+1. Display the results of translation app.
 
 # Steps
-## Step 1
+## Step 1 
+Create an Android Virtual Device 
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/AVD.png)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/androidVirtualDevice.png)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/availableOSVersions.png)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/installingOSVersion.png)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/addingVirtualDevice.png)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/androidEmulator.png)
 
-## Step 2
+
+## Step 2 
+Android App Development 
+Open the Translate App project in Android Studio
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/newAndroidProject.png)
+The Login Page 
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/loginPage.png)
+Update the user name and password
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/updatedUserPermission.png)
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/loginApp.png)
+Update the translate app
+
 
 ## Step 3
 
 # Results  
-### Output 1  
+### Output 1 
+User is Logged-in and translates 'Hi'
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/output1.png)
 
 ### Output 2  
-
-### Output 3  
+Translation of English text
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP4/Documents/output2.png) 
 
 # References 
