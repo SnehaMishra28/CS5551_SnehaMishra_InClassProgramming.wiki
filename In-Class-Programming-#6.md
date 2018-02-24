@@ -27,17 +27,17 @@ Create a simple ionic application having tabs displaying a login and a register 
 ## Step 3: Run the App
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP6/Documents/runningTheApp.png) 
 
-## Step 3: Modify the code for the login page in the App
+## Step 4: Modify the code for the login page in the App
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP6/Documents/LoginCode.png) 
 
-## Step 3: Modify the code for the registration page in the App
+## Step 5: Modify the code for the registration page in the App
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP6/Documents/RegisterCode.png) 
 
-## Step 3: Creating the App in Ionic
+## Step 6: Creating the App in Ionic
 ### Register with Ionic 
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP6/Documents/ionicRegisteration.png)
 
-### Creating a project 
+### Create a project 
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP6/Documents/creatingIonicProject.png) 
 
 ### Creating the App 
