@@ -79,5 +79,7 @@ Professor: YugYung Lee
 ### Output 6: Updated Database after picture upload
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP7/Documents/updateFirebaseDatabase.png) 
 
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP7/Documents/updatedDatabse.png) 
+
 # References: 
 https://console.firebase.google.com/
