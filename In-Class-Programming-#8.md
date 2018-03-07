@@ -14,7 +14,7 @@ Professor: YugYung Lee
 Make a Rest call to the url (http://numbersapi.com/MONTH/DATE/date?json) and display the text value.
 
 # Features
-1.   Make a Rest call.
+1.   Make a Rest call to the given url.
 1.   Display the text attribute value for the json response.
 1.   Update the given source code for a different response.
 
