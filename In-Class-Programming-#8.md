@@ -11,10 +11,10 @@ Professor: YugYung Lee
 [GitHub](https://github.com/camlecuyer/CS5551_ICP_LEcuyer/wiki/ICP_Tutorial_3) 
 
 # Objective  
-Make a Rest call to the url (http://numbersapi.com/MONTH/DATE/date?json) and display the text value.
+Make a Rest call to the url (our Project related API) and display the text value.
 
 # Features
-1.   Make a Rest call to the given url.
+1.   Make a Rest call to the url (https://api.indix.com/v2/summary/productscountryCode=US&q=polo&app_key=w2xqtl4uBXLJnCk0zscGrt86TEh80bmx).
 1.   Display the text attribute value for the json response.
 1.   Update the given source code for a different response.
 
