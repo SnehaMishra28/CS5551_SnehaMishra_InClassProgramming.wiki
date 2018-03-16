@@ -81,8 +81,10 @@ Professor: YugYung Lee
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP9/Document/DatabaseUpdated1.png)
 
 ## Step 5: Error faced
+Needed to convert the JSON file correctly before use.
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP9/Document/error1.png)
 
+### Data received by the server was null, needed to update the correct data type before passing it to server.
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP9/Document/error2.png)
 
 # Results  
@@ -96,6 +98,7 @@ Professor: YugYung Lee
 ### Output 2: Database updated
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP9/Document/DatabaseUpdated2.png)  
 
+### Result of the text search of contacts
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP9/Document/outputContactTextSearch.png)
 
 # References 
