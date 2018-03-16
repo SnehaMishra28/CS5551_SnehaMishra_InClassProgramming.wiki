@@ -11,11 +11,13 @@ Professor: YugYung Lee
 [GitHub](https://github.com/camlecuyer/CS5551_ICP_LEcuyer/wiki/ICP_Tutorial_9) 
 
 # Objective
+Create a NodeJS Application that can insert and retrieve data from a MongoDB database
 
 # Features
-1.   
-1.   
-1.   
+1. Create a new database in your Mlab account and add a user 
+1. Create a document and insert in to the database
+1. This Document should have fields as User ID, First Name, Last Name, Mobile Number and City
+1. Search the database using the phone number and display the result in the Console
 
 # Steps
 ## Step 1: Install the necessary modules
