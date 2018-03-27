@@ -14,9 +14,9 @@ Professor: YugYung Lee
 Deploy NodeJS project to the Heroku cloud. 
 
 # Features
-### NodeJS project in a client/server format.  
-### Change the project as per our project.  
-### Deploy the project to the Heroku cloud. 
+1. NodeJS project in a client/server format.  
+1. Change the project as per our project.  
+1. Deploy the project to the Heroku cloud. 
 
 # Steps
 ## Step 1: Create an account in Heroku and install Heroku CLI  
