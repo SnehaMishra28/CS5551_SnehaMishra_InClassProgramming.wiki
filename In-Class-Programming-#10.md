@@ -11,12 +11,12 @@ Professor: YugYung Lee
 [GitHub](https://github.com/camlecuyer/CS5551_ICP_LEcuyer/wiki/ICP_Tutorial_3) 
 
 # Objective  
-Deploy NodeJS project to the Heroku cloud. 
+NodeJS Application Deployment to the Heroku cloud. 
 
 # Features
-1. NodeJS project in a client/server format.  
-1. Change the project as per our project.  
-1. Deploy the project to the Heroku cloud. 
+1. NodeJS Application in a client/server format.  
+1. Change the Application as per our project.  
+1. Deploy this Application to the Heroku cloud. 
 
 # Steps
 ## Step 1: Create an account in Heroku and install Heroku CLI  
