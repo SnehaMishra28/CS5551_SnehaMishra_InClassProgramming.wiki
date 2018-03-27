@@ -11,22 +11,35 @@ Professor: YugYung Lee
 [GitHub](https://github.com/camlecuyer/CS5551_ICP_LEcuyer/wiki/ICP_Tutorial_3) 
 
 # Objective  
-Deploy project to cloud (using Heroku).
+Deploy NodeJS project to the Heroku cloud. 
 
 # Features
-1.   Change the web-service as per our project.  
-1.   Deploy it to cloud.
+### NodeJS project in a client/server format.  
+### Change the project as per our project.  
+### Deploy the project to the Heroku cloud. 
 
 # Steps
-## Step 1: Create an account in Heroku.
+## Step 1: Create an account in Heroku and install Heroku CLI  
+This image displays account creation in Heroku 
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP10/Document/Screen%20Shot%202018-03-22%20at%202.38.57%20PM.png)
 
-## Create a new app
+This image displays creating a new app
 ![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP10/Document/Screen%20Shot%202018-03-22%20at%202.44.23%20PM.png)
 
-## Step 2
+The image shows the installation of Heroku CLI 
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP10/Document/Screen%20Shot%202018-03-22%20at%202.55.42%20PM.png)
 
-## Step 3
+This image shows the checking of versions 
+![](https://github.com/SnehaMishra28/AdvanceSoftwareEngineering_CS5551_Spring2018/blob/master/ICP/ICP10/Document/Screen%20Shot%202018-03-22%20at%202.57.41%20PM.png)
+
+## Step 2: Create a NodeJS project  
+
+
+## Step 3: Deploy this project to Heroku  
+
+
+## Step 4: Modify the given project as per our project  
+
 
 # Results  
 ### Output 1  
