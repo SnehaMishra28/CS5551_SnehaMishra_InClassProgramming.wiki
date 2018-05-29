@@ -1,1 +1,1 @@
-### This is for all the In-Class Programming (ICP) work for the course ASE (CS5551).
+### This is for all the In-Class Programming (ICP) work in the course Advanced Software Engineering (CS 5551).
